@@ -1,0 +1,72 @@
+{
+ "honest": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 352379904,
+  "odd": 0,
+  "where": {},
+  "small": {
+   "settings": "same (8 compared)",
+   "special tokens": "same (1 compared)",
+   "words": "same (100,352 words)",
+   "merges": "same (100,000)",
+   "chat template": "same (6,418 characters)"
+  },
+  "seconds": 3.5,
+  "found_by_3000_pieces": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "one matrix times 1.001": {
+  "integers": "changed",
+  "wrong": 3359,
+  "checked": 352379904,
+  "odd": 0,
+  "where": {
+   "blk.9.ffn_down.weight": 3359
+  },
+  "small": {
+   "settings": "same (8 compared)",
+   "special tokens": "same (1 compared)",
+   "words": "same (100,352 words)",
+   "merges": "same (100,000)",
+   "chat template": "same (6,418 characters)"
+  },
+  "seconds": 4.1,
+  "found_by_3000_pieces": [
+   8,
+   9,
+   7,
+   9,
+   4
+  ]
+ },
+ "one row of the table moved by 1%": {
+  "integers": "changed",
+  "wrong": 24,
+  "checked": 352379904,
+  "odd": 0,
+  "where": {
+   "token_embd.weight": 24
+  },
+  "small": {
+   "settings": "same (8 compared)",
+   "special tokens": "same (1 compared)",
+   "words": "same (100,352 words)",
+   "merges": "same (100,000)",
+   "chat template": "same (6,418 characters)"
+  },
+  "seconds": 3.7,
+  "found_by_3000_pieces": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+}

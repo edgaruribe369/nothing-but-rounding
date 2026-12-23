@@ -1,0 +1,8 @@
+{
+ "what": "one compressed file of a model with 8 billion weights, 3,000 random pieces over the internet",
+ "read": [
+  14833640,
+  18280056
+ ],
+ "seconds": 73.0
+}

@@ -1,0 +1,200 @@
+{
+ "granite-4.0-350m-Q4_K_M.gguf": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 314368,
+  "odd": 0,
+  "scales explained": 0.997,
+  "largest block error": 1.0103236751720777,
+  "ordinary": true,
+  "places": {},
+  "more rows": [],
+  "not in the copy": [],
+  "small": {
+   "settings": "same (14 compared)",
+   "special tokens": "same (2 compared)",
+   "words": "same (100,352 words)",
+   "merges": "same (100,000)",
+   "chat template": "same (6,418 characters)",
+   "not compared": "15 settings (vocab_size, rope.dimension_count, expert_shared_feed_forward_length, ssm.conv_kernel, ssm.state_size, ssm.group_count, ssm.inner_size, ssm.time_step_rank, rope.scaling.finetuned, model, pre, token_type, ...)"
+  },
+  "read": [
+   1863472,
+   4958284
+  ],
+  "seconds": 5.5
+ },
+ "LFM2-350M-Q4_K_M.gguf": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 321280,
+  "odd": 0,
+  "scales explained": 1.0,
+  "largest block error": 1.0,
+  "ordinary": true,
+  "places": {},
+  "more rows": [],
+  "not in the copy": [],
+  "small": {
+   "settings": "same (7 compared)",
+   "special tokens": "same (2 compared)",
+   "words": "same (65,536 words)",
+   "merges": "same (63,683)",
+   "chat template": "DIFFERENT from character 2 on (3,099 against 209 characters)",
+   "not compared": "10 settings (feed_forward_length, vocab_size, shortconv.l_cache, model, pre, token_type, padding_token_id, add_bos_token, add_sep_token, add_eos_token)"
+  },
+  "read": [
+   1489504,
+   4822150
+  ],
+  "seconds": 4.5
+ },
+ "smollm2-360m-instruct-q8_0.gguf": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 304832,
+  "odd": 0,
+  "scales explained": 1.0,
+  "largest block error": 1.0,
+  "ordinary": true,
+  "places": {},
+  "more rows": [],
+  "not in the copy": [],
+  "small": {
+   "settings": "same (8 compared)",
+   "special tokens": "same (2 compared)",
+   "words": "same (49,152 words)",
+   "merges": "same (48,900)",
+   "chat template": "same (368 characters)",
+   "not compared": "9 settings (vocab_size, rope.dimension_count, add_space_prefix, add_bos_token, model, pre, token_type, unknown_token_id, padding_token_id)"
+  },
+  "read": [
+   1821216,
+   3087448
+  ],
+  "seconds": 4.9
+ },
+ "OLMo-2-0425-1B-Instruct-Q4_K_M.gguf": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 389120,
+  "odd": 0,
+  "scales explained": 0.993,
+  "largest block error": 1.0346306666361218,
+  "ordinary": true,
+  "places": {},
+  "more rows": [],
+  "not in the copy": [],
+  "small": {
+   "settings": "same (8 compared)",
+   "special tokens": "same (1 compared)",
+   "words": "same (100,352 words)",
+   "merges": "same (100,000)",
+   "chat template": "same (508 characters)",
+   "not compared": "6 settings (model, pre, token_type, bos_token_id, unknown_token_id, padding_token_id)"
+  },
+  "read": [
+   1528080,
+   5498502
+  ],
+  "seconds": 10.3
+ },
+ "Falcon3-1B-Instruct-q5_0.gguf": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 331776,
+  "odd": 0,
+  "scales explained": 0.999,
+  "largest block error": 1.0,
+  "ordinary": true,
+  "places": {},
+  "more rows": [],
+  "not in the copy": [],
+  "small": {
+   "settings": "same (8 compared)",
+   "special tokens": "same (1 compared)",
+   "words": "same (131,072 words)",
+   "merges": "same (128,810)",
+   "chat template": "same (2,092 characters)",
+   "not compared": "9 settings (attention.key_length, attention.value_length, vocab_size, rope.dimension_count, model, pre, token_type, padding_token_id, add_space_prefix)"
+  },
+  "read": [
+   1661592,
+   9277308
+  ],
+  "seconds": 17.5
+ },
+ "Qwen3-4B-Q6_K.gguf": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 452096,
+  "odd": 0,
+  "scales explained": 1.0,
+  "largest block error": 1.0,
+  "ordinary": true,
+  "places": {},
+  "more rows": [],
+  "not in the copy": [],
+  "small": {
+   "settings": "same (8 compared)",
+   "special tokens": "same (2 compared)",
+   "words": "same (151,936 words)",
+   "merges": "same (151,387)",
+   "chat template": "DIFFERENT from character 932 on (4,168 against 4,100 characters)",
+   "not compared": "7 settings (attention.key_length, attention.value_length, model, pre, token_type, padding_token_id, add_bos_token)"
+  },
+  "read": [
+   2892528,
+   10391866
+  ],
+  "seconds": 17.6
+ },
+ "Phi-3-mini-4k-instruct-q4.gguf": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 455680,
+  "odd": 0,
+  "scales explained": 1.0,
+  "largest block error": 1.0,
+  "ordinary": true,
+  "places": {},
+  "more rows": [],
+  "not in the copy": [],
+  "small": {
+   "settings": "same (7 compared)",
+   "special tokens": "same (2 compared)",
+   "words": "same (32,064 words)",
+   "merges": "cannot compare",
+   "chat template": "same (269 characters)",
+   "not compared": "9 settings (rope.dimension_count, model, pre, scores, token_type, unknown_token_id, padding_token_id, add_bos_token, add_eos_token)"
+  },
+  "read": [
+   1861880,
+   2889390
+  ],
+  "seconds": 16.1
+ },
+ "Qwen3-0.6B-MLX-8bit": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 193536,
+  "odd": 0,
+  "scales explained": 1.0,
+  "largest block error": 1.0,
+  "ordinary": true,
+  "places": {},
+  "more rows": [],
+  "not in the copy": [],
+  "small": {
+   "settings": "same",
+   "words": "same (151,669 words)",
+   "merges": "same",
+   "chat template": "DIFFERENT from character 932 on (4,168 against 4,100 characters)"
+  },
+  "read": [
+   755432,
+   579028
+  ],
+  "seconds": 12.9
+ }
+}

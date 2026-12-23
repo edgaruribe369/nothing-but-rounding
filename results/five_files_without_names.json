@@ -1,0 +1,125 @@
+{
+ "why": "The maker of these five files hasn't been asked yet. Nothing here is a hint of harm.",
+ "files": {
+  "a": {
+   "checked": 449536,
+   "wrong": 202172,
+   "odd": 42,
+   "by format": {
+    "MLX4": {
+     "checked": 384000,
+     "wrong": 144943,
+     "odd": 42
+    },
+    "BF16": {
+     "checked": 65536,
+     "wrong": 57229,
+     "odd": 0
+    }
+   },
+   "matrices explained by rescaled columns, of those looked at": [
+    22,
+    25
+   ]
+  },
+  "b": {
+   "checked": 833536,
+   "wrong": 186096,
+   "odd": 153,
+   "by format": {
+    "F32": {
+     "checked": 65536,
+     "wrong": 0,
+     "odd": 0
+    },
+    "Q8_0": {
+     "checked": 768000,
+     "wrong": 186096,
+     "odd": 153
+    }
+   },
+   "matrices explained by rescaled columns, of those looked at": [
+    0,
+    0
+   ]
+  },
+  "c": {
+   "checked": 964096,
+   "wrong": 619707,
+   "odd": 0,
+   "by format": {
+    "F32": {
+     "checked": 196096,
+     "wrong": 183145,
+     "odd": 0
+    },
+    "Q6_K": {
+     "checked": 171520,
+     "wrong": 86912,
+     "odd": 0
+    },
+    "Q4_K": {
+     "checked": 596480,
+     "wrong": 349650,
+     "odd": 0
+    }
+   },
+   "matrices explained by rescaled columns, of those looked at": [
+    0,
+    27
+   ]
+  },
+  "d": {
+   "checked": 964096,
+   "wrong": 542608,
+   "odd": 0,
+   "by format": {
+    "F32": {
+     "checked": 196096,
+     "wrong": 183145,
+     "odd": 0
+    },
+    "Q6_K": {
+     "checked": 73216,
+     "wrong": 0,
+     "odd": 0
+    },
+    "Q5_0": {
+     "checked": 694784,
+     "wrong": 359463,
+     "odd": 0
+    }
+   },
+   "matrices explained by rescaled columns, of those looked at": [
+    0,
+    27
+   ]
+  },
+  "e": {
+   "checked": 1076224,
+   "wrong": 673008,
+   "odd": 0,
+   "by format": {
+    "Q6_K": {
+     "checked": 155904,
+     "wrong": 88307,
+     "odd": 0
+    },
+    "F32": {
+     "checked": 308224,
+     "wrong": 293256,
+     "odd": 0
+    },
+    "Q4_K": {
+     "checked": 612096,
+     "wrong": 291445,
+     "odd": 0
+    }
+   },
+   "matrices explained by rescaled columns, of those looked at": [
+    15,
+    24
+   ]
+  }
+ }
+}

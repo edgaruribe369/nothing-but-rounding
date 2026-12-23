@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+exam/ref/llama.cpp/
+exam/ref/*.dylib
+work/
+models/

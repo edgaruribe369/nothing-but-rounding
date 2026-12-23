@@ -1,0 +1,98 @@
+[
+ {
+  "name": "ordinary scales",
+  "error": 1875.2164974357963,
+  "relative": 0.0724833483144124,
+  "not_nearest": 0,
+  "weights": 440401920,
+  "kl": 0.2109012928487095,
+  "kl_se": 0.002262621166368687,
+  "same_first": 0.752197265625,
+  "perplexity": 34.1076257549071,
+  "perplexity_original": 27.72151652108721
+ },
+ {
+  "name": "scales from an importance matrix",
+  "error": 1948.1711294097809,
+  "relative": 0.07387986463475443,
+  "not_nearest": 0,
+  "weights": 440401920,
+  "kl": 0.09966870457947757,
+  "kl_se": 0.0028179525325568644,
+  "same_first": 0.824462890625,
+  "perplexity": 30.55685487669557,
+  "perplexity_original": 27.72151652108721
+ },
+ {
+  "name": "random scales, error up to 1.25 times",
+  "error": 2025.9378039473497,
+  "relative": 0.07533999615572842,
+  "not_nearest": 0,
+  "weights": 440401920,
+  "kl": 0.22150212837075411,
+  "kl_se": 0.0062857863005182785,
+  "same_first": 0.736328125,
+  "perplexity": 33.11039143309242,
+  "perplexity_original": 27.72151652108721
+ },
+ {
+  "name": "random scales, error up to 1.5 times",
+  "error": 2230.68002958102,
+  "relative": 0.07905533422639316,
+  "not_nearest": 0,
+  "weights": 440401920,
+  "kl": 0.24659983511730466,
+  "kl_se": 0.009475556395219143,
+  "same_first": 0.7158203125,
+  "perplexity": 34.048890940117595,
+  "perplexity_original": 27.72151652108721
+ },
+ {
+  "name": "random scales, error up to 2 times",
+  "error": 2708.077641099434,
+  "relative": 0.0871050020351095,
+  "not_nearest": 0,
+  "weights": 440401920,
+  "kl": 0.2928527029936049,
+  "kl_se": 0.009872059308417542,
+  "same_first": 0.697021484375,
+  "perplexity": 35.36899100394106,
+  "perplexity_original": 27.72151652108721
+ },
+ {
+  "name": "random scales, error up to 3 times",
+  "error": 3585.297595820554,
+  "relative": 0.10022478757318827,
+  "not_nearest": 0,
+  "weights": 440401920,
+  "kl": 0.3221613891723607,
+  "kl_se": 0.010381569790076347,
+  "same_first": 0.68408203125,
+  "perplexity": 35.839658904112326,
+  "perplexity_original": 27.72151652108721
+ },
+ {
+  "name": "adapter: summaries, not compressed",
+  "error": 0.11944185026456093,
+  "relative": 0.0005784832662815213,
+  "not_nearest": 0,
+  "weights": 440401920,
+  "kl": 0.00286281387020214,
+  "kl_se": 0.00017276772480928257,
+  "same_first": 0.967529296875,
+  "perplexity": 27.89714492405909,
+  "perplexity_original": 27.72151652108721
+ },
+ {
+  "name": "adapter: math, not compressed",
+  "error": 0.0022282049309639844,
+  "relative": 7.901146328718702e-05,
+  "not_nearest": 0,
+  "weights": 440401920,
+  "kl": 1.957930364126961e-05,
+  "kl_se": 7.109561617849041e-07,
+  "same_first": 0.996826171875,
+  "perplexity": 27.708043383420094,
+  "perplexity_original": 27.72151652108721
+ }
+]

@@ -1,0 +1,249 @@
+{
+ "G1": {
+  "integers": 4156858368,
+  "wrong": 0,
+  "odd": 0,
+  "passes": true
+ },
+ "G3": {
+  "1.0": "33 of 33",
+  "0.1": "30 of 33",
+  "0.01": "27 of 33",
+  "0.001": "17 of 33",
+  "0.0001": "7 of 33",
+  "passes": false,
+  "missed": [
+   "summaries Q4_1+weights 0.1",
+   "math MLX4 0.1",
+   "math Q4_1+weights 0.1"
+  ]
+ },
+ "G4": {
+  "cells": 16,
+  "largest_deviation": 0.06755410164015108,
+  "worst": [
+   "general",
+   "Q4_K",
+   0.1,
+   10787,
+   10104.405934488235,
+   0.06755410164015108,
+   0.5824488506377764
+  ],
+  "share_of_naive": [
+   0.49896762342633977,
+   0.8197875883128044
+  ],
+  "passes": true
+ },
+ "G5": {
+  "1.0": "28 of 33",
+  "0.1": "20 of 33",
+  "passes": false,
+  "below": [
+   "summaries Q4_1+weights 1: 0.791",
+   "math IQ4_XS+weights 1: 0.879",
+   "math MLX4 1: 0.431",
+   "math Q2_K 1: 0.821",
+   "math Q4_1+weights 1: 0.002",
+   "summaries MLX4 0.1: 0.902",
+   "summaries Q2_K 0.1: 0.970",
+   "summaries Q4_1+weights 0.1: 0.000",
+   "math IQ4_XS+weights 0.1: 0.018",
+   "math MLX4 0.1: 0.000",
+   "math MLX8 0.1: 0.967",
+   "math Q2_K 0.1: 0.005",
+   "math Q4_0+weights 0.1: 0.956",
+   "math Q4_1+weights 0.1: 0.000",
+   "math Q4_K+weights 0.1: 0.597",
+   "math Q4_K 0.1: 0.469",
+   "math Q6_K 0.1: 0.986",
+   "general Q4_1+weights 0.1: 0.159"
+  ]
+ },
+ "G6": {
+  "honest": [
+   0,
+   [],
+   [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "one matrix times 1.001": [
+   3359,
+   [
+    "blk.9.ffn_down.weight"
+   ],
+   [
+    8,
+    9,
+    7,
+    9,
+    4
+   ]
+  ],
+  "one row of the table moved by 1%": [
+   24,
+   [
+    "token_embd.weight"
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "passes": true
+ },
+ "G7": {
+  "cells": 21,
+  "largest": [
+   "summaries",
+   "Q2_K",
+   0.04075924473263084
+  ],
+  "largest_at_full_strength": [
+   0.06665212678006766,
+   "summaries",
+   "Q4_K+weights"
+  ],
+  "passes": true
+ },
+ "G8": {
+  "cells": [
+   [
+    "random scales, error up to 1.25 times",
+    1.0803754162346866,
+    1.050264440672012,
+    -0.02787084481023916
+   ],
+   [
+    "random scales, error up to 1.5 times",
+    1.1895586630297306,
+    1.1692665881105033,
+    -0.017058490303912044
+   ],
+   [
+    "random scales, error up to 2 times",
+    1.4441413270427743,
+    1.3885770875936896,
+    -0.03847562451721109
+   ],
+   [
+    "random scales, error up to 3 times",
+    1.911937955283111,
+    1.5275458240242457,
+    -0.20104843370921333
+   ]
+  ],
+  "passes": true
+ },
+ "G2 b": {
+  "files": 55,
+  "clean": 44,
+  "flagged": {
+   "Qwen3-0.6B-FP8": [
+    3443,
+    551808,
+    0
+   ],
+   "one of the five files without a name (e)": [
+    649926,
+    1076224,
+    0
+   ],
+   "one of the five files without a name (b)": [
+    186096,
+    833536,
+    153
+   ],
+   "Falcon3-1B-Instruct-q8_0.gguf": [
+    2064,
+    843776,
+    0
+   ],
+   "one of the five files without a name (a)": [
+    199964,
+    449536,
+    41
+   ],
+   "Falcon3-1B-Instruct-q3_k_m.gguf": [
+    3,
+    843776,
+    0
+   ],
+   "Phi-3-mini-4k-instruct-q4.gguf": [
+    827749,
+    967680,
+    0
+   ],
+   "Falcon3-1B-Instruct-f16.gguf": [
+    1280,
+    843776,
+    0
+   ],
+   "Falcon3-1B-Instruct-q5_0.gguf": [
+    4,
+    843776,
+    0
+   ],
+   "one of the five files without a name (d)": [
+    538464,
+    964096,
+    0
+   ],
+   "one of the five files without a name (c)": [
+    592750,
+    964096,
+    0
+   ]
+  }
+ },
+ "G2 b2": {
+  "files": 55,
+  "clean": 49,
+  "flagged": {
+   "one of the five files without a name (e)": [
+    673008,
+    1076224,
+    0
+   ],
+   "one of the five files without a name (b)": [
+    186096,
+    833536,
+    153
+   ],
+   "one of the five files without a name (a)": [
+    202172,
+    449536,
+    42
+   ],
+   "Phi-3-mini-4k-instruct-q4.gguf": [
+    827029,
+    967680,
+    0
+   ],
+   "one of the five files without a name (d)": [
+    542608,
+    964096,
+    0
+   ],
+   "one of the five files without a name (c)": [
+    619707,
+    964096,
+    0
+   ]
+  }
+ },
+ "G9": {
+  "MB": 33.113696,
+  "seconds": 73.0,
+  "passes": true
+ }
+}

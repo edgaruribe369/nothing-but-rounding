@@ -1,0 +1,28 @@
+{
+ "exact_products": 16252928,
+ "rounding_trick": 2201200,
+ "toy": {
+  "possible": 4096,
+  "clean_at_most": 16,
+  "bound": 16
+ },
+ "one_hidden_scale": {
+  "largest": 64,
+  "bound": 121
+ },
+ "scale_and_offset_test": {
+  "compared": 3540,
+  "largest": 15,
+  "bound": 37
+ },
+ "flips": {
+  "largest_deviation_in_standard_errors": 1.51
+ },
+ "sample": {
+  "simulated": 0.9485,
+  "formula": 0.951
+ },
+ "distance": {
+  "largest_share_of_the_bound": 0.903
+ }
+}

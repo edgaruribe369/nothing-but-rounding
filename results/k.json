@@ -1,0 +1,306 @@
+{
+ "Qwen3-0.6B": {
+  "Q8_0": {
+   "integers": 46137344,
+   "over_half_a_step": 332762,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.5521126760563381,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q8_0, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 332762,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.5521126760563381,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q4_0": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.0,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q4_0, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 361491,
+   "beyond_the_width": 349529,
+   "largest_error_in_steps": 1.834567901234568,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q5_0": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.0,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q5_0, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 417323,
+   "beyond_the_width": 386014,
+   "largest_error_in_steps": 1.6451612903225807,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q4_1": {
+   "integers": 46137344,
+   "over_half_a_step": 58824,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.5048543689320388,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q4_1, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 404506,
+   "beyond_the_width": 343871,
+   "largest_error_in_steps": 1.6063651591289783,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q5_1": {
+   "integers": 46137344,
+   "over_half_a_step": 116026,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.5100671140939598,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q5_1, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 504017,
+   "beyond_the_width": 363039,
+   "largest_error_in_steps": 1.2432432432432432,
+   "blocks": 1441792,
+   "rule_of_this_project": 0
+  },
+  "Q2_K": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  },
+  "Q2_K, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  },
+  "Q3_K": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  },
+  "Q3_K, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  },
+  "Q4_K": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  },
+  "Q4_K, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  },
+  "Q5_K": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  },
+  "Q5_K, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  },
+  "Q6_K": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  },
+  "Q6_K, importance weights": {
+   "integers": 46137344,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 180224,
+   "rule_of_this_project": 0
+  }
+ },
+ "TinyLlama-1.1B-Chat": {
+  "Q8_0": {
+   "integers": 25161728,
+   "over_half_a_step": 188128,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.5373134328358209,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q8_0, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 188128,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.5373134328358209,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q4_0": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.0,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q4_0, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 192474,
+   "beyond_the_width": 185831,
+   "largest_error_in_steps": 1.4814422057264052,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q5_0": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.0,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q5_0, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 227679,
+   "beyond_the_width": 210543,
+   "largest_error_in_steps": 1.374323279195669,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q4_1": {
+   "integers": 25161728,
+   "over_half_a_step": 32854,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.5048543689320388,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q4_1, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 223101,
+   "beyond_the_width": 189524,
+   "largest_error_in_steps": 1.186046511627907,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q5_1": {
+   "integers": 25161728,
+   "over_half_a_step": 65922,
+   "beyond_the_width": 0,
+   "largest_error_in_steps": 0.5100671140939598,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q5_1, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 276873,
+   "beyond_the_width": 199298,
+   "largest_error_in_steps": 1.437330439500814,
+   "blocks": 786304,
+   "rule_of_this_project": 0
+  },
+  "Q2_K": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  },
+  "Q2_K, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  },
+  "Q3_K": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  },
+  "Q3_K, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  },
+  "Q4_K": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  },
+  "Q4_K, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  },
+  "Q5_K": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  },
+  "Q5_K, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  },
+  "Q6_K": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  },
+  "Q6_K, importance weights": {
+   "integers": 25161728,
+   "over_half_a_step": 0,
+   "largest_excess": 0.0,
+   "blocks": 98288,
+   "rule_of_this_project": 0
+  }
+ }
+}

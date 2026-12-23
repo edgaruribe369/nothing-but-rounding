@@ -1,0 +1,26 @@
+{
+ "on, without the matrix": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "explained": 0.0,
+  "blocks": 1737
+ },
+ "on, with the matrix": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "explained": 0.9763960852043754,
+  "blocks": 1737
+ },
+ "off, without the matrix": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "explained": 0.0,
+  "blocks": 1737
+ },
+ "off, with the matrix": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "explained": 1.0,
+  "blocks": 1737
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "integers only": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 352379904,
+  "scales explained": null,
+  "largest block error": 1.0,
+  "ordinary": false,
+  "seconds": 7.2
+ },
+ "integers and scales": {
+  "integers": "nothing but rounding",
+  "wrong": 0,
+  "checked": 352379904,
+  "scales explained": 0.9873860677083334,
+  "largest block error": 1.1336595256228512,
+  "ordinary": true,
+  "seconds": 113.2
+ }
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+type: software
+title: "nothing-but-rounding: checking a compressed model file against the original"
+abstract: "Compares a compressed language model (GGUF, MLX, FP8) with the official original, tests whether every stored integer is the nearest one, and whether the scales are the ordinary ones. With proofs of what a passed test means and what it leaves open. Needs no recipe, no calibration file and no graphics chip."
+authors:
+  - family-names: Uribe
+    given-names: Edgar
+repository-code: "https://github.com/edgaruribe369/nothing-but-rounding"
+url: "https://github.com/edgaruribe369/nothing-but-rounding"
+license: Apache-2.0
+date-released: 2026-12-23
+keywords:
+  - "quantization"
+  - "model files"
+  - "supply chain"
+  - "integrity"
+  - "large language models"
+  - "GGUF"
+  - "MLX"
+  - "FP8"
