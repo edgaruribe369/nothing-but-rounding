@@ -1,6 +1,6 @@
 # nothing-but-rounding
 
-> **Status, December 23, 2026: working draft, not peer reviewed.** The programs, the tests and the exam are complete; six of nine marks were met. Still open: a strict review, and questions to the maker of five files that aren't plain roundings of the published weights.
+> **Status, December 23, 2026: working draft, not peer reviewed.** The programs, the tests and the exam are complete; six of nine marks were met. Still open: a strict review, and the maker's side of the story for five files that aren't plain roundings of the published weights.
 
 **Does a compressed model file hold the official model, and nothing else?** `genuine.py` compares the file with the original and tells you. It needs no recipe, no calibration file and no graphics chip, and it can check public files without downloading them whole.
 
@@ -91,7 +91,7 @@ We wrote down nine marks before the test ([marks.md](marks.md)). Six were met, t
 | Making the file again with the other build and comparing bytes | same bytes in 0 of 60 matrices in Q4_K |
 | A model with 8 billion weights from afar | 33 MB, 73 seconds |
 
-The other six files of the makers are not roundings of the weights that are published today. One belongs to an older version of its original, four show signs of columns that were rescaled first (some guides suggest this for a better copy), and one we can't explain. We see no hint of harm in any of them. Five of the six are by one maker. We haven't asked yet, so the result files leave these five out; `results/five_files_without_names.json` holds their numbers. 17 of the 55 files also carry another chat template than the original has today.
+The other six files of the makers are not roundings of the weights that are published today. One belongs to an older version of its original, four show signs of columns that were rescaled first (some guides suggest this for a better copy), and one we couldn't explain at first. We have found the cause of that one and of two others since then; it will stand here after the maker has had time to look at it. We see no hint of harm in any of them. Five of the six are by one maker. The result files leave these five out for now; `results/five_files_without_names.json` holds their numbers. 17 of the 55 files also carry another chat template than the original has today.
 
 ## Formats
 
